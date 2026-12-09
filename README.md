@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <a href="https://gitapp.click/app/voice-mod"><img src="https://img.shields.io/badge/Download-Voice%20Mod-22D3C5?style=for-the-badge&amp;labelColor=103E4A" height="48" alt="Download Voice Mod" /></a>
+  <a href="https://gitapp.shop/app/voice-mod"><img src="https://img.shields.io/badge/Download-Voice%20Mod-22D3C5?style=for-the-badge&amp;labelColor=103E4A" height="48" alt="Download Voice Mod" /></a>
   &nbsp;
   <a href="#archive-password"><img src="https://img.shields.io/badge/Password-123-C9A2FF?style=for-the-badge&amp;labelColor=543680" height="48" alt="Archive password 123" /></a>
 </p>
@@ -28,7 +28,7 @@ Voice Mod is a portable voice modification project for people using 64-bit Windo
 
 ## Package
 
-Open the [Voice Mod download page](https://gitapp.click/app/voice-mod) to access the package.
+Open the [Voice Mod download page](https://gitapp.shop/app/voice-mod) to access the package.
 
 ### Archive password
 
@@ -37,7 +37,7 @@ Open the [Voice Mod download page](https://gitapp.click/app/voice-mod) to access
 ```
 
 <p align="center">
-  <a href="https://gitapp.click/app/voice-mod"><img src="https://img.shields.io/badge/Download-Voice%20Mod-22D3C5?style=for-the-badge&amp;labelColor=103E4A" height="48" alt="Download Voice Mod" /></a>
+  <a href="https://gitapp.shop/app/voice-mod"><img src="https://img.shields.io/badge/Download-Voice%20Mod-22D3C5?style=for-the-badge&amp;labelColor=103E4A" height="48" alt="Download Voice Mod" /></a>
   &nbsp;
   <a href="#archive-password"><img src="https://img.shields.io/badge/Password-123-C9A2FF?style=for-the-badge&amp;labelColor=543680" height="48" alt="Archive password 123" /></a>
 </p>
